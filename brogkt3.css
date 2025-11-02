@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Marhey:wght@300..700&family=Story+Script&display=swap');
+*{
+    font-family: marhey;
+
+
+}
+body{
+    background-color: rgb(242, 242, 242);
+}
+.container{
+    background-color: mediumspringgreen;
+    border: 3px solid mediumseagreen;
+    border-radius: 10px;
+    width: fit-content;
+    margin: 100px auto;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+img{
+    width: 200px;
+    border-radius: 50%;
+    height: 200px;
+
+    border: 3px solid mediumseagreen;
+}
+ button{
+    background-color: rgb(255, 191, 0);
+     border-radius: 8px; 
+    border: none;
+    transition: 0.2;
+} 
+ button:active{
+    scale: 0. 95;
+  
+ }
